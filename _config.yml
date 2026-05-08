@@ -1,0 +1,12 @@
+# GitHub Pages Configuration
+title: Caroline Clemente Macedo
+description: Currículo Profissional - Planejamento de Materiais | Operação Logística | Análise de KPIs
+url: https://ca-clemente.github.io
+
+# Build settings
+exclude:
+  - .gitignore
+  - README.md
+
+# Output settings
+permalink: /

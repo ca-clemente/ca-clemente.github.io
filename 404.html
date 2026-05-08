@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página não encontrada | Caroline Clemente Macedo</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .error-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        text-align: center;
+        padding: 2rem;
+      }
+
+      .error-container h1 {
+        font-size: 4rem;
+        color: var(--brand);
+        margin: 0 0 1rem;
+      }
+
+      .error-container p {
+        font-size: 1.25rem;
+        color: var(--muted);
+        margin: 0.5rem 0;
+      }
+
+      .error-container a {
+        display: inline-block;
+        margin-top: 2rem;
+        padding: 0.75rem 1.5rem;
+        background: var(--brand);
+        color: white;
+        text-decoration: none;
+        border-radius: 0.25rem;
+        transition: background 0.2s;
+      }
+
+      .error-container a:hover {
+        background: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="background-layer" aria-hidden="true"></div>
+
+    <div class="error-container">
+      <h1>404</h1>
+      <p>Página não encontrada</p>
+      <p>Desculpe, a página que você está procurando não existe.</p>
+      <a href="/">Voltar ao Currículo</a>
+    </div>
+  </body>
+</html>
