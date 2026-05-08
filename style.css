@@ -90,7 +90,7 @@ body {
   content: "";
   position: absolute;
   inset: 0 0 auto 0;
-  height: 10mm;
+  height: 8mm;
   background: linear-gradient(90deg, var(--brand) 0%, color-mix(in srgb, var(--brand) 60%, #fff) 65%, #ffffff 100%);
   opacity: 0.12;
 }
@@ -104,10 +104,14 @@ body {
   padding-bottom: 9px;
 }
 
+.resume-header-info {
+  flex: 1;
+}
+
 .resume-header h1 {
   margin: 0;
   color: #113947;
-  font-size: 1.9rem;
+  font-size: 1.5rem;
   line-height: 1.1;
 }
 
@@ -118,10 +122,21 @@ body {
 }
 
 .resume-header a {
+  display: inline-block;
+  margin-top: 6px;
   color: var(--brand);
   text-decoration: none;
   font: 700 0.86rem/1.25 "Trebuchet MS", sans-serif;
-  text-align: right;
+}
+
+.profile-photo {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid var(--brand-soft);
+  flex-shrink: 0;
 }
 
 .muted {
@@ -232,11 +247,7 @@ section p {
   }
 
   .resume-header {
-    flex-direction: column;
-  }
-
-  .resume-header a {
-    text-align: left;
+    flex-direction: row;
   }
 }
 
